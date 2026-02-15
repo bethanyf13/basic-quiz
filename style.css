@@ -1,0 +1,53 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: white;
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+}
+
+.container {
+  width: 400px;
+  background: #1e1e1e;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+h1 {
+  text-align: center;
+}
+
+#answers button {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#answers button:hover {
+  opacity: 0.85;
+}
+
+#feedback {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+#next-btn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#next-btn:hover {
+  opacity: 0.9;
+}
